@@ -1,0 +1,29 @@
+# QuantPro 量化交易系统 - 依赖列表
+
+# 核心依赖
+pandas>=2.0.0
+numpy>=1.24.0
+
+# 数据处理
+lxml>=4.9.0
+beautifulsoup4>=4.12.0
+requests>=2.31.0
+
+# 数据库
+sqlalchemy>=2.0.0
+
+# 科学计算
+scipy>=1.10.0
+
+# 金融数据（可选）
+# akshare>=1.12.0  # 如安装失败可注释
+
+# 可视化（可选）
+# matplotlib>=3.7.0
+# plotly>=5.14.0
+
+# 日志
+loguru>=0.7.0
+
+# 测试
+pytest>=7.3.0
